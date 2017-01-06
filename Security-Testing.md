@@ -29,4 +29,18 @@
   * Not on domain user
   * On domain user
   * Alternative login method credentials
-  
+ 
+## Forgotten password
+* Reset password
+  * Via email
+  * Via application
+  * Via third party authentication
+  * Via domain tools (e.g. active directory)
+* Login 
+  * New password
+  * Old password
+  * Incorrect password
+* Password strength
+  * Alphanumeric
+  * Length
+  * Non-alphanumeric characters
