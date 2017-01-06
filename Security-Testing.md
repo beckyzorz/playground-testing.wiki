@@ -22,3 +22,11 @@
   * Disable
   * Hard delete
 
+## Login
+* Login as
+  * Invited user
+  * Disabled user
+  * Not on domain user
+  * On domain user
+  * Alternative login method credentials
+  
