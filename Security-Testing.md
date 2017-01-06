@@ -29,7 +29,12 @@
   * Not on domain user
   * On domain user
   * Alternative login method credentials
- 
+* SQL Injection
+* XSS
+  * JavaScript
+  * DB Script
+  * HTML
+
 ## Forgotten password
 * Reset password
   * Via email
